@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+output/
+input/
+.vscode/
+create_notebook.py
+update_notebook.py
+append_notebook.py
+append_notebook_step*.py
+fix_oom_notebook.py
+update_notebook_visualizations.py
